@@ -1,1 +1,1 @@
-CGI VFX related repo for web applications.
+CDN of videos for our main website.
